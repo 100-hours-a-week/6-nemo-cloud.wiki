@@ -8,7 +8,7 @@
 - [CD 설계](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/3.-CD(%EC%A7%80%EC%86%8D%EC%A0%81-%EB%B0%B0%ED%8F%AC)-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%B6%95)
 - [Docker 설계](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/4.-Docker-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%ED%99%94-%EB%B0%B0%ED%8F%AC)
 - [Kubeadm 설계](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/5.-Kubeadm-%EC%98%A4%EC%BC%80%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98)
-- [Kubernetes 설계](v0-design/Kubernetes.md)
+- [Kubernetes 설계](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/6.-Kubernetes(AWS-ECS-or-EKS)%EA%B8%B0%EB%B0%98-%EB%B0%B0%ED%8F%AC-%EC%9E%90%EB%8F%99%ED%99%94)
 
 ---
 
