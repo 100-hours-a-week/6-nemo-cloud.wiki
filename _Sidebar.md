@@ -34,3 +34,8 @@
 - 🛠️ [구축: EKS-Prod](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/%F0%9F%9B%A0%EF%B8%8F-%EA%B5%AC%EC%B6%95:-v3-EKS-%EA%B8%B0%EB%B0%98-Prod-%ED%99%98%EA%B2%BD)
 - 📈 [부하테스트](v3-k8s/부하테스트.md)
 - 🧭 [회고](v3-k8s/회고.md)
+
+## 📕 최종 회고 및 향후 계획
+- 🧑🏻‍💻 [glenn](glenn.md)
+- 🧑🏻‍💻 [sean](sean.md)
+
