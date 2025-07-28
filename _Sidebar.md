@@ -16,7 +16,7 @@
 
 ---
 
-## 🐳 v2.0: Docker 기반 3-Tier 분리
+## 🐳 v2: Docker 기반 3-Tier 분리
 - 🧩 [설계: Docker 컨테이너화 배포](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/%F0%9F%A7%A9-%EC%84%A4%EA%B3%84:-Docker-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%ED%99%94-%EB%B0%B0%ED%8F%AC)
 - 🛠️ [구축: v2 인프라](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/%F0%9F%9B%A0%EF%B8%8F-%EA%B5%AC%EC%B6%95:-v2-%EC%9D%B8%ED%94%84%EB%9D%BC)
 - 🛠️ [구축: v2 배포 파이프라인](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/%F0%9F%9B%A0%EF%B8%8F-%EA%B5%AC%EC%B6%95:-v2-%EB%B0%B0%ED%8F%AC-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)
@@ -27,7 +27,7 @@
 
 ---
 
-## ☸️ v3.0: Kubernetes + GitOps
+## ☸️ v3: Kubernetes + GitOps
 - 🧩 [설계: Kubeadm-Dev](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/%F0%9F%A7%A9-%EC%84%A4%EA%B3%84:-Kubeadm%E2%80%90Dev)
 - 🧩 [설계: EKS-Prod](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/%F0%9F%A7%A9-%EC%84%A4%EA%B3%84:-EKS%E2%80%90Prod)
 - 🛠️ [구축: Kubeadm-Dev](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/%F0%9F%9B%A0%EF%B8%8F-%EA%B5%AC%EC%B6%95:-v3-Kubadm-%EA%B8%B0%EB%B0%98-Dev-%ED%99%98%EA%B2%BD)
