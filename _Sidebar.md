@@ -8,7 +8,7 @@
 - 🧩 [설계: CD(지속적 배포) 파이프라인](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/%F0%9F%A7%A9-%EC%84%A4%EA%B3%84:-CD(%EC%A7%80%EC%86%8D%EC%A0%81-%EB%B0%B0%ED%8F%AC)-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)
 - 🛠️ [구축: v.1.0 인프라](https://github.com/100-hours-a-week/6-nemo-wiki/wiki/%5BCL%5D-v1-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%84%B1-%EB%AC%B8%EC%84%9C%ED%99%94)
 - 🛠️ [구축: v.1.0 배포](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/%F0%9F%9B%A0%EF%B8%8F-%EA%B5%AC%EC%B6%95:-v.1.0-%EB%B0%B0%ED%8F%AC)
-- 🛠️ [구축: v.1.0 배포](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/%F0%9F%9B%A0%EF%B8%8F-%EA%B5%AC%EC%B6%95:-v.1.0-%EB%B0%B0%ED%8F%AC)
+- 🛠️ [구축: v.1.0 CI/CD 파이프라인](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/%F0%9F%9B%A0%EF%B8%8F-%EA%B5%AC%EC%B6%95:-v.1.0-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)
 
 - 📈 [부하테스트](v1-bigbang/부하테스트.md)
 - 🧭 [회고](v1-bigbang/회고.md)
