@@ -21,8 +21,8 @@
 ---
 
 ## ☸️ v3.0: Kubernetes + GitOps
-- 🧩 [설계: Kubeadm 오케스트레이션](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/5.-Kubeadm-%EC%98%A4%EC%BC%80%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98)
-- 🧩 [설계: Kubernetes(ECS 또는 EKS) 기반 자동화](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/6.-Kubernetes(AWS-ECS-or-EKS)%EA%B8%B0%EB%B0%98-%EB%B0%B0%ED%8F%AC-%EC%9E%90%EB%8F%99%ED%99%94)
+- 🧩 [설계: Kubeadm-Dev](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/5.-Kubeadm-%EC%98%A4%EC%BC%80%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98)
+- 🧩 [설계: EKS-Prod](https://github.com/100-hours-a-week/6-nemo-cloud/wiki/6.-Kubernetes(AWS-ECS-or-EKS)%EA%B8%B0%EB%B0%98-%EB%B0%B0%ED%8F%AC-%EC%9E%90%EB%8F%99%ED%99%94)
 - 🛠️ [구축](v3-k8s/구축.md)
 - 📈 [부하테스트](v3-k8s/부하테스트.md)
 - 🧭 [회고](v3-k8s/회고.md)
